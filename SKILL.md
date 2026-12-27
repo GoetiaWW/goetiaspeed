@@ -41,3 +41,7 @@ Exercise an empty cache, a warm cache, a slow first row, an out-of-order respons
 Compare time to first useful content, time to usable visible rows, request count and errors. Separate optional details from completion of the visible page. Report sample count and conditions. Use percentiles only with enough measurements. If a fixture proves ordering alone, describe exactly that and leave live latency unclaimed.
 
 Report the cause, change, measured outcome and remaining constraint. In review-only mode, give the highest-impact recommendation and its verification plan without changing the project.
+
+## Assets and interaction
+
+For page weight or slow interaction, record the route, viewport, device, network profile and cache state. Compare the same journey before and after. Inspect the largest image, font delays, blocking scripts, unused bundle weight and layout shifts. Check input responsiveness during loading. Prefer responsive image sizing and deferred noncritical work. Keep the primary visible image discoverable immediately. Report repeated measurements, variability and visual regressions separately from field data.
