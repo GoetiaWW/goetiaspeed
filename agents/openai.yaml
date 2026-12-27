@@ -1,0 +1,5 @@
+interface:
+  display_name: "GoetiaSpeed"
+  short_description: "Measure and fix slow data-backed screens"
+  brand_color: "#D6A545"
+  default_prompt: "Use $goetiaspeed to trace this slow view, prioritize visible results, and verify cold and warm loads."
